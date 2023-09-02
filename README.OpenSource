@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_third_party_javalang",                   # 上游开源软件名全称
+        "License":         # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE.TXT"      # 许可证所在文件路径
+        "Version Number": "0664afb7f4d40254312693f2e833c1ed4ac551c7",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/c2nes/javalang.git@0664afb7f4d40254312693f2e833c1ed4ac551c7",   # 上游软件包发布地址
+        "Description": "chromium java插件"           # 开源软件功能描述
+    }
+]
