@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "javalang",
+        "License": "MIT",
+        "License File": "LICENSE.TXT",
+        "Version Number": "0664afb7f4d40254312693f2e833c1ed4ac551c7",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/c2nes/javalang.git@0664afb7f4d40254312693f2e833c1ed4ac551c7",
+        "Description": "chromium java插件"
+    }
+]
